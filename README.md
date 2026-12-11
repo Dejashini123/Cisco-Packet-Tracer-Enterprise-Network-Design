@@ -1,6 +1,6 @@
 # 🌐 Cisco Packet Tracer – Enterprise Network Design and Topology Creation
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Cisco-Packet%20Tracer-00ADEF?style=for-the-badge&logo=cisco&logoColor=white](https://img.shields.io/badge/Cisco-Packet%20Tracer-00ADEF?style=for-the-badge\&logo=cisco\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Networking-Enterprise%20LAN-blue?style=for-the-badge](https://img.shields.io/badge/Networking-Enterprise%20LAN-blue?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/IPv4-Subnetting-orange?style=for-the-badge](https://img.shields.io/badge/IPv4-Subnetting-orange?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Project-CCNA%20Practical-success?style=for-the-badge](https://img.shields.io/badge/Project-CCNA%20Practical-success?style=for-the-badge)" /> \</p>
+
 
 ## 📌 Project Overview
 
@@ -397,74 +397,14 @@ Refer to the individual lab folders for the completed addressing tables.
 
 # 📸 PROJECT SCREENSHOTS
 
-The following screenshots will be added after completing the Packet Tracer simulations:
+# 1. <img width="800" height="500" alt="image" src="https://github.com/user-attachments/assets/2d75cbe5-24bb-4054-b11d-e56438a49270" />
+# 2.<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/9ff79e6e-09dc-4b7c-aa90-a93004fab4e8" />
+# 3.<img width="1726" height="1135" alt="image" src="https://github.com/user-attachments/assets/23a99665-e34f-437e-9b09-3998de3285e4" />
+# 4.<img width="1280" height="720" alt="image" src="https://github.com/user-attachments/assets/4f95b9d1-b39e-417f-9778-66c55eae7375" />
 
-| Lab           | Screenshot                   |
-| ------------- | ---------------------------- |
-| Campus LAN    | Complete topology diagram    |
-| Campus LAN    | VLAN configuration           |
-| Campus LAN    | Inter-VLAN connectivity      |
-| Branch Office | Complete topology diagram    |
-| Branch Office | Static routing configuration |
-| Branch Office | Branch connectivity          |
-| Enterprise    | Complete topology diagram    |
-| Enterprise    | DHCP configuration           |
-| Enterprise    | Server connectivity          |
 
-*The Mermaid diagrams above are illustrative designs, not screenshots of completed simulations.*
 
-# 📂 REPOSITORY STRUCTURE
 
-```text
-Cisco-Packet-Tracer-Enterprise-Network-Design/
-│
-├── README.md
-│
-├── Lab-1-Campus-LAN/
-│   ├── Lab1-Campus-LAN.pkt
-│   ├── topology-screenshot.png
-│   ├── addressing-table.md
-│   ├── configurations.txt
-│   └── verification-screenshots/
-│
-├── Lab-2-Branch-Office-Network/
-│   ├── Lab2-Branch-Office.pkt
-│   ├── topology-screenshot.png
-│   ├── addressing-table.md
-│   ├── configurations.txt
-│   └── verification-screenshots/
-│
-├── Lab-3-Multilayer-Enterprise/
-│   ├── Lab3-Multilayer-Enterprise.pkt
-│   ├── topology-screenshot.png
-│   ├── addressing-table.md
-│   ├── configurations.txt
-│   └── verification-screenshots/
-│
-├── Report/
-│   └── Enterprise-Network-Design-Report.pdf
-│
-└── Peer-Review/
-    └── peer-review-feedback.md
-```
-
-# 📄 PROJECT DOCUMENTATION
-
-A consolidated PDF report will contain:
-
-1. Introduction and project objectives.
-2. Campus LAN topology diagram.
-3. Branch Office Network topology diagram.
-4. Multi-Layer Enterprise topology diagram.
-5. Network component details.
-6. IPv4 addressing and subnetting tables.
-7. VLAN configuration summary.
-8. Router and switch configuration details.
-9. DHCP implementation.
-10. Ping and traceroute results.
-11. Connectivity verification screenshots.
-12. Implementation observations.
-13. Conclusion.
 
 # 🎓 LEARNING OUTCOMES
 
@@ -481,16 +421,7 @@ Through this project, I aim to develop practical experience in:
 - Troubleshooting network connectivity issues.
 - Documenting and evaluating network implementations.
 
-# 📈 PROJECT STATUS
 
-| Lab           | Description               | Status  |
-| ------------- | ------------------------- | ------- |
-| Lab 1         | Campus LAN                | Planned |
-| Lab 2         | Branch Office Network     | Planned |
-| Lab 3         | Multi-Layer Enterprise    | Planned |
-| Documentation | Consolidated PDF Report   | Pending |
-| Verification  | Ping and Traceroute       | Pending |
-| Peer Review   | Review of Two Submissions | Pending |
 
 # 🔗 REFERENCES
 
